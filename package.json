@@ -57,7 +57,7 @@
     "@types/jsonwebtoken": "8.3.7",
     "@types/lodash": "4.17.16",
     "@types/node": "20.4.0",
-    "@types/react": "18.2.0",
+    "@types/react": "18.2.1",
     "autoprefixer": "10.4.17",
     "expose-loader": "4.1.0",
     "patch-package": "8.0.1",
