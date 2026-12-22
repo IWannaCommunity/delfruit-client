@@ -35,7 +35,7 @@
     "lodash": "4.17.23",
     "marked": "9.0.1",
     "next": "13.1.3",
-    "next-transpile-modules": "10.0.0",
+    "next-transpile-modules": "10.0.1",
     "overlayscrollbars": "2.1.1",
     "purecss": "0.6.0",
     "react": "18.2.0",
