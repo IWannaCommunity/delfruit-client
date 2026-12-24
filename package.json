@@ -58,7 +58,7 @@
     "@types/lodash": "4.17.18",
     "@types/node": "20.4.1",
     "@types/react": "18.2.2",
-    "autoprefixer": "10.4.18",
+    "autoprefixer": "10.4.19",
     "expose-loader": "4.1.0",
     "patch-package": "8.0.1",
     "postcss": "8.4.21",
