@@ -56,7 +56,7 @@
     "@types/js-cookie": "3.0.6",
     "@types/jsonwebtoken": "8.3.8",
     "@types/lodash": "4.17.19",
-    "@types/node": "20.4.2",
+    "@types/node": "20.4.3",
     "@types/react": "18.2.3",
     "autoprefixer": "10.4.19",
     "expose-loader": "4.1.0",
