@@ -1,3 +1,11 @@
+Delicious Fruit [Client, Weeping Higan] v2027.0.4 (2026-12-25)
+==============================================================
+
+### 🔄 Changed
+
+- Upgraded various dependencies.
+
+
 Delicious Fruit [Client, Weeping Higan] v2027.0.3 (2026-12-24)
 ==============================================================
 
