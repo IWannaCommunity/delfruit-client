@@ -37,6 +37,6 @@ RUN npm run export
 
 ### STAGE 2: Setup ###
 
-FROM alpine:3.17.0
+FROM alpine:3.17.1
 
 COPY --from=builder /nextjs-app/out /app/
