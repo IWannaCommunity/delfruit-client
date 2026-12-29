@@ -25,7 +25,7 @@ export default function RestoreGame(): AnyElem {
       name: game.name ?? "",
       url: game.url ?? "",
       author: Array.isArray(game.author) ? game.author : [],
-      author_raw: Array.isArray(game.author) ? game.author.join(" ") : "",
+      authorRaw: Array.isArray(game.author) ? game.author.join(", ") : "",
       removed: Boolean(game.removed)
     };
   }

@@ -28,7 +28,7 @@ function sanitizeGameForPatch(game: GameExt): Game {
 		url: game.url ?? "",
 		urlSpdrn: game.urlSpdrn ?? "",
 		author: Array.isArray(game.author) ? game.author : [],
-		author_raw: Array.isArray(game.author) ? game.author.join(", ") : "",
+		authorRaw: Array.isArray(game.author) ? game.author.join(", ") : "",
 		collab: Boolean(game.collab),
 		dateCreated: game.dateCreated
 			? new Date(game.dateCreated).toISOString()
