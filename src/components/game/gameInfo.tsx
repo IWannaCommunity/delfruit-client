@@ -203,7 +203,10 @@ export default function GameInfo({
 
 	async function actionAdminChangeGameCreators() {
 		try {
-			const authors = [creatorInput.trim()];
+				const authors = creatorInput
+					.split(",")
+					.map((author) => author.trim())
+					.filter((author) => author.length > 0);
 
 			const g = sanitizeGameForPatch({
 				...game,
@@ -390,7 +393,9 @@ export default function GameInfo({
 						const trimmed = author.trim();
 						return (
 							<React.Fragment key={trimmed}>
-								<Link href={`/search/?author=${trimmed}`}>{trimmed}</Link>
+								<Link href={`/search/?author=${encodeURIComponent(trimmed)}`}>
+									{trimmed}
+								</Link>
 								{i < arr.length - 1 && ", "}
 							</React.Fragment>
 						);
